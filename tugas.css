@@ -1,0 +1,11 @@
+/* style.css */
+.w3-button:hover {
+    background-color: #ff9800;
+    color: white;
+    transition: 0.3s;
+}
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
